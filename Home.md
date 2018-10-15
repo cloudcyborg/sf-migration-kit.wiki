@@ -1,5 +1,5 @@
-# SF Migration Kit Wiki
+## SF Migration Kit Wiki
 
-#### This wiki consists of instructions on how to use this tool. Please click on the appropriate section on the sidebar to the right.
+#### Firstly, I'd urge you to check out the video tutorial [here]
 
-#### Check out the video tutorial here
+#### To read the documentation, click on the appropriate page on the right
